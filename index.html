@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="focus-shell">
+        <div class="interval-options">
+            <button class="period-selector is-active" data-limit="1500">Pomodoro</button>
+            <button class="period-selector" data-limit="300">Short Break</button>
+            <button class="period-selector" data-limit="900">Long Break</button>
+        </div>
+        
+        <div class="time-readout">25:00</div>
+        
+        <button id="toggle-execution">START</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

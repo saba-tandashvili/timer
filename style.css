@@ -1,0 +1,64 @@
+body {
+    background-color: #2D0000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.5s ease;
+}
+
+.focus-shell {
+    background-color: black;
+    padding: 50px 50px;
+    border-radius: 15px;
+    text-align: center;
+    width: 400px;
+}
+
+.interval-options {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+}
+
+.period-selector {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 5px 12px;
+    border-radius: 5px;
+    
+}
+
+.period-selector.is-active {
+    background-color: #2D0000;
+    font-weight: bold;
+}
+
+.time-readout {
+    font-size: 100px;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+#toggle-execution {
+    background-color: white;
+    color: #2D0000;
+    border: none;
+    padding: 15px 60px;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: rgb(235, 235, 235) 0px 6px 0px;
+}
+
+#toggle-execution:active {
+    transform: translateY(6px);
+    box-shadow: none;
+}
